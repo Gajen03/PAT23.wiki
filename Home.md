@@ -1,6 +1,6 @@
 # IT PAT 
 Specification Document
-### RHB KICK OFF
+## RHB KICK OFF
 
 ***
 
@@ -14,6 +14,8 @@ The purpose of RHB KICK OFF is to display all football match scores, football pl
 
 This application's target user group will be all students,teachers and coaches of Reddam House Ballito who have an interest or want to know more about RHB FC. Sometimes people can't come to football matches and still want to know what happened during them. This app is the perfect solution for that problem as not only does it give you match results it also gives you the stats along with it.The application will focus on teams at Reddam House Ballito.
 
+
+***
 
 ## 2. Motivation and Research
 
@@ -49,6 +51,8 @@ Every squad member of the team is added to the  teams team sheet of a team the u
 
 This app will also have a player rating system for the players in squads. Each player will start off with a base rating and depending on how they play during fixture their rating will either increase or decrease depending on their own personal stats
 
+
+***
 
 ## 3. Specifications of program functionality
 ///// PENDING A LOT
@@ -117,6 +121,8 @@ Who Assisted the goals
 Who got carded
 
 
+***
+
 ## 4. Specifications of interface
 ///// PENDING
 ### 4.1. Theme
@@ -162,7 +168,9 @@ Location(Used in the case of add a match result when the user wants to state the
 Position(Used in the case of adding a new player when selecting the position of said player )
 
 
-**## 5. Specifications of help**
+***
+
+## 5. Specifications of help
 
 
 There will be pop up Help Screens throughout the App which will include what the user did incorrectly and what they must do to correct it.
@@ -181,6 +189,8 @@ Example: When the user is inputting a new player's name but they type an integer
 
 // insert screenshot of the instructions on screen
 
+
+***
 
 ## 6. Specifications of permanent data storage
 //// PENDING 
@@ -218,6 +228,8 @@ Per Player
 Goals
 Assists
 Red/Yellow Cards
+
+***
 
 ## 7. Hardware and software requirements
 
