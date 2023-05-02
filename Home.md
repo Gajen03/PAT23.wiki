@@ -169,7 +169,7 @@ Position(Used in the case of adding a new player when selecting the position of 
 
 ***
 
-##** 5. Specifications of help**
+## ** 5. Specifications of help**
 
 
 There will be pop up Help Screens throughout the App which will include what the user did incorrectly and what they must do to correct it.
