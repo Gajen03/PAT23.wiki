@@ -117,7 +117,7 @@ Who got carded
 ## 4. Specifications of interface
 ///// PENDING
 ### 4.1. Theme
-
+![](https://github.com/Gajen03/PAT23/blob/master/PAT23/images/hex.png)
 *hex codes are below colours*
 
 Colour Names:
