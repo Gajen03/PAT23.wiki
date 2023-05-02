@@ -4,7 +4,7 @@
 
 ***
 
-## 1.1. Problem summary
+## **1. Problem summary**
 
 ![](https://github.com/Gajen03/PAT23/blob/master/PAT23/images/rhb.png)
 
@@ -17,7 +17,7 @@ This application's target user group will be all students,teachers and coaches o
 
 ***
 
-## 2. Motivation and Research
+## **2. Motivation and Research**
 
 ### 2.1. Existing solution
 
@@ -54,7 +54,7 @@ This app will also have a player rating system for the players in squads. Each p
 
 ***
 
-## 3. Specifications of program functionality
+## **3. Specifications of program functionality**
 ///// PENDING A LOT
 
 ### 3.1. Login Screen 
@@ -123,7 +123,7 @@ Who got carded
 
 ***
 
-## 4. Specifications of interface
+## **4. Specifications of interface**
 ///// PENDING
 ### 4.1. Theme
 ![](https://github.com/Gajen03/PAT23/blob/master/PAT23/images/hex.png)
@@ -170,7 +170,7 @@ Position(Used in the case of adding a new player when selecting the position of 
 
 ***
 
-## 5. Specifications of help
+##** 5. Specifications of help**
 
 
 There will be pop up Help Screens throughout the App which will include what the user did incorrectly and what they must do to correct it.
@@ -192,7 +192,7 @@ Example: When the user is inputting a new player's name but they type an integer
 
 ***
 
-## 6. Specifications of permanent data storage
+## **6. Specifications of permanent data storage**
 //// PENDING 
 
 ### 6.1 Users
@@ -231,7 +231,7 @@ Red/Yellow Cards
 
 ***
 
-## 7. Hardware and software requirements
+## **7. Hardware and software requirements**
 
 ### 7.1 Programmer Requirements
 
