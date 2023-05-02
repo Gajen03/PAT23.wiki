@@ -1,9 +1,12 @@
 # IT PAT 
 Specification Document
 ### RHB KICK OFF
+
+***
+
 ## 1.1. Problem summary
 
-![](https://github.com/Gajen03/PAT22/blob/master/PAT22/src/main/resources/image/fifa.png)
+![](https://github.com/Gajen03/PAT23/blob/master/PAT23/images/rhb.png)
 
 The purpose of RHB KICK OFF is to display all football match scores, football players,team sheets and stats for the students of Reddam House Ballito that take part in the sport. This app will allow any member of the Reddam House community to use it.
 
